@@ -18,7 +18,7 @@ cargo clippy --all-targets                               # kept at zero warnings
 cargo fmt
 cargo run -- tests\samples\nfe-homologacao.xml           # open a file; add --cpu before it to force CPU drawing
 cargo run --example snapshot -- target\paginas tests\samples\nfe-homologacao.xml   # one PNG per page, no window
-iscc installer\fiscaldoc.iss                             # dist\FiscalDoc-Setup.exe; needs Inno Setup 6 (ISCC.exe is often not on PATH) and a release build
+iscc installer\fiscaldoc.iss                             # dist\FiscalDoc-Setup.exe; needs Inno Setup 7.1 or later (ISCC.exe is often not on PATH) and a release build
 ```
 
 `snapshot` is the quickest way to see a layout change. It does not show the window's own interface.
@@ -59,4 +59,4 @@ There are two halves, joined by `canvas::Document`.
 
 - Code carries no comments; names and structure explain it.
 - Files in `tests/samples` contain only fictitious data. Never add a real document, certificate or signature. The `recusar-*` files must be refused.
-- The C runtime is linked statically (`.cargo/config.toml`), so the installer ships only the executable and the licence text.
+- The C runtime is linked statically (`.cargo/config.toml`), so the installer ships only the executable and the licence texts. `installer/THIRD-PARTY.txt` lists the linked libraries; update it when dependencies change.

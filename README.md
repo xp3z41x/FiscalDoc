@@ -67,8 +67,14 @@ No Explorador de Arquivos, você também pode clicar no XML com o botão direito
 
 Funciona no Windows 10 (versão 1607 ou posterior) e no Windows 11, em computadores de 64 bits.
 
+1. Baixe o **[FiscalDoc-Setup.exe](https://github.com/xp3z41x/FiscalDoc/releases/latest/download/FiscalDoc-Setup.exe)**.
+2. Escolha se quer instalar só para você ou para todos os usuários do computador.
+3. Deixe marcada a opção **Abrir arquivos .xml com o FiscalDoc**, se quiser abrir as notas com dois cliques.
+
 > [!NOTE]
-> O instalador ainda não foi publicado. Quando estiver pronto, ficará na página de [versões](../../releases).
+> O instalador não tem assinatura digital, por isso o Windows pode mostrar um aviso. Para continuar, clique em **Mais informações** e em **Executar assim mesmo**.
+>
+> Se os arquivos `.xml` já abrem em outro programa, o Windows pede que você confirme a troca nas Configurações.
 
 ## Perguntas frequentes
 
