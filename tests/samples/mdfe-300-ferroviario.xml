@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdfeProc versao="3.00" xmlns="http://www.portalfiscal.inf.br/mdfe">
+<MDFe xmlns="http://www.portalfiscal.inf.br/mdfe"><infMDFe versao="3.00" Id="MDFe41260911222333000181580010000056031334406030">
+<ide><cUF>41</cUF><tpAmb>1</tpAmb><tpEmit>1</tpEmit>
+<mod>58</mod><serie>1</serie><nMDF>5603</nMDF><cMDF>33440603</cMDF>
+<cDV>0</cDV><modal>4</modal>
+<dhEmi>2026-09-14T08:40:11-03:00</dhEmi><tpEmis>1</tpEmis>
+<procEmi>0</procEmi><verProc>3.0.2</verProc>
+<UFIni>PR</UFIni><UFFim>SP</UFFim>
+<infMunCarrega><cMunCarrega>4106902</cMunCarrega><xMunCarrega>CURITIBA</xMunCarrega></infMunCarrega>
+<dhIniViagem>2026-09-14T10:00:00-03:00</dhIniViagem></ide>
+<emit><CNPJ>11222333000181</CNPJ><IE>9999999990</IE>
+<xNome>INDUSTRIA E COMERCIO ZENITE SA</xNome><xFant>ANA PAULA MARTINS</xFant>
+<enderEmit><xLgr>TRAVESSA DO MIRANTE</xLgr><nro>2986</nro><xBairro>CENTRO</xBairro>
+<cMun>4106902</cMun><xMun>CURITIBA</xMun><CEP>99999990</CEP><UF>PR</UF>
+<fone>9999999990</fone></enderEmit></emit>
+<infModal versaoModal="3.00"><ferrov>
+<trem><xPref>TR98529</xPref><dhTrem>2026-09-14T09:35:20-03:00</dhTrem><xOri>ZCT</xOri><xDest>ZST</xDest><qVag>6</qVag></trem>
+<vag><pesoBC>60.000</pesoBC><pesoR>58.250</pesoR><serie>X99</serie><nVag>99887958</nVag><nSeq>1</nSeq><TU>72.500</TU></vag>
+<vag><pesoBC>60.000</pesoBC><pesoR>58.250</pesoR><serie>G89</serie><nVag>00987958</nVag><nSeq>2</nSeq><TU>9.999</TU></vag>
+<vag><pesoBC>60.000</pesoBC><pesoR>58.250</pesoR><serie>P89</serie><nVag>79987958</nVag><nSeq>3</nSeq><TU>99.99</TU></vag>
+<vag><pesoBC>60.000</pesoBC><pesoR>58.250</pesoR><serie>T89</serie><nVag>25987958</nVag><nSeq>4</nSeq><TU>89.999</TU></vag>
+<vag><pesoBC>60.000</pesoBC><pesoR>58.250</pesoR><serie>A34</serie><nVag>21508958</nVag><nSeq>5</nSeq><TU>64.125</TU></vag>
+<vag><pesoBC>60.000</pesoBC><pesoR>58.250</pesoR><serie>B89</serie><nVag>61257958</nVag><nSeq>6</nSeq><TU>71.05</TU></vag>
+</ferrov></infModal>
+<infDoc><infMunDescarga><cMunDescarga>3548500</cMunDescarga><xMunDescarga>SANTOS</xMunDescarga>
+<infCTe><chCTe>41260911222333000181570010000918211410008214</chCTe></infCTe>
+<infCTe><chCTe>41260911222333000181570010000918221410008220</chCTe></infCTe>
+</infMunDescarga></infDoc>
+<prodPred><tpCarga>05</tpCarga><xProd>ARTIGO DE AMOSTRA</xProd></prodPred>
+<tot><qCTe>2</qCTe><vCarga>1148320.55</vCarga><cUnid>02</cUnid><qCarga>407.6630</qCarga></tot>
+<lacres><nLacre>LAC0099123</nLacre></lacres>
+<lacres><nLacre>LAC0099124</nLacre></lacres>
+<infAdic><infCpl>TEXTO DE AMOSTRA</infCpl></infAdic>
+</infMDFe>
+<infMDFeSupl><qrCodMDFe>https://dfe-portal.svrs.rs.gov.br/mdfe/qrCode?chMDFe=41260911222333000181580010000056031334406030&amp;tpAmb=1</qrCodMDFe></infMDFeSupl>
+</MDFe>
+<protMDFe versao="3.00"><infProt><tpAmb>1</tpAmb><verAplic>PR-v3_0_2</verAplic>
+<chMDFe>41260911222333000181580010000056031334406030</chMDFe><dhRecbto>2026-09-14T08:41:03-03:00</dhRecbto>
+<nProt>999999999999990</nProt><digVal>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</digVal><cStat>100</cStat>
+<xMotivo>TEXTO DE AMOSTRA</xMotivo></infProt></protMDFe>
+</mdfeProc>

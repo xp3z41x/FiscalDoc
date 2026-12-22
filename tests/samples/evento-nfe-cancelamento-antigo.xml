@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<procCancNFe versao="2.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+<cancNFe versao="2.00"><infCanc Id="ID41110911222333000181550010000012341000012341">
+<tpAmb>1</tpAmb><xServ>CANCELAR</xServ><chNFe>41110911222333000181550010000012341000012341</chNFe>
+<nProt>999999999999990</nProt><xJust>TEXTO DE AMOSTRA DA JUSTIFICATIVA</xJust>
+</infCanc></cancNFe>
+<retCancNFe versao="2.00"><infCanc>
+<tpAmb>1</tpAmb><verAplic>PR-v2_0_0</verAplic><cStat>101</cStat><xMotivo>Cancelamento de NF-e homologado</xMotivo>
+<cUF>41</cUF><chNFe>41110911222333000181550010000012341000012341</chNFe><dhRecbto>2011-09-19T09:15:30</dhRecbto>
+<nProt>999999999999991</nProt></infCanc></retCancNFe>
+</procCancNFe>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdfeProc versao="3.00" xmlns="http://www.portalfiscal.inf.br/mdfe">
+<MDFe xmlns="http://www.portalfiscal.inf.br/mdfe"><infMDFe versao="3.00" Id="MDFe41260911222333000181580010000056011334406019">
+<ide><cUF>41</cUF><tpAmb>1</tpAmb><tpEmit>1</tpEmit>
+<mod>58</mod><serie>1</serie><nMDF>5601</nMDF><cMDF>33440601</cMDF>
+<cDV>9</cDV><modal>2</modal>
+<dhEmi>2026-09-14T08:40:11-03:00</dhEmi><tpEmis>1</tpEmis>
+<procEmi>0</procEmi><verProc>3.0.2</verProc>
+<UFIni>PR</UFIni><UFFim>SP</UFFim>
+<infMunCarrega><cMunCarrega>4125506</cMunCarrega><xMunCarrega>SAO JOSE DOS PINHAIS</xMunCarrega></infMunCarrega>
+<dhIniViagem>2026-09-14T10:00:00-03:00</dhIniViagem></ide>
+<emit><CNPJ>11222333000181</CNPJ><IE>9999999990</IE>
+<xNome>INDUSTRIA E COMERCIO ZENITE SA</xNome><xFant>ANA PAULA MARTINS</xFant>
+<enderEmit><xLgr>TRAVESSA DO MIRANTE</xLgr><nro>2986</nro><xBairro>CENTRO</xBairro>
+<cMun>4106902</cMun><xMun>CURITIBA</xMun><CEP>99999990</CEP><UF>PR</UF>
+<fone>9999999990</fone></enderEmit></emit>
+<infModal versaoModal="3.00"><aereo>
+<nac>PP</nac><matr>ZZQ</matr><nVoo>AB1234</nVoo>
+<cAerEmb>CWB</cAerEmb><cAerDes>GRU</cAerDes><dVoo>2026-09-15</dVoo>
+</aereo></infModal>
+<infDoc><infMunDescarga><cMunDescarga>3518800</cMunDescarga><xMunDescarga>GUARULHOS</xMunDescarga>
+<infCTe><chCTe>41260911222333000181570010000918011410008017</chCTe></infCTe>
+<infCTe><chCTe>41260911222333000181570010000918021410008022</chCTe></infCTe>
+</infMunDescarga></infDoc>
+<prodPred><tpCarga>05</tpCarga><xProd>ARTIGO DE AMOSTRA</xProd></prodPred>
+<tot><qCTe>2</qCTe><vCarga>48320.55</vCarga><cUnid>01</cUnid><qCarga>420.0000</qCarga></tot>
+<lacres><nLacre>LAC0099123</nLacre></lacres>
+<lacres><nLacre>LAC0099124</nLacre></lacres>
+<infAdic><infCpl>TEXTO DE AMOSTRA</infCpl></infAdic>
+</infMDFe>
+<infMDFeSupl><qrCodMDFe>https://dfe-portal.svrs.rs.gov.br/mdfe/qrCode?chMDFe=41260911222333000181580010000056011334406019&amp;tpAmb=1</qrCodMDFe></infMDFeSupl>
+</MDFe>
+<protMDFe versao="3.00"><infProt><tpAmb>1</tpAmb><verAplic>PR-v3_0_2</verAplic>
+<chMDFe>41260911222333000181580010000056011334406019</chMDFe><dhRecbto>2026-09-14T08:41:03-03:00</dhRecbto>
+<nProt>999999999999990</nProt><digVal>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</digVal><cStat>100</cStat>
+<xMotivo>TEXTO DE AMOSTRA</xMotivo></infProt></protMDFe>
+</mdfeProc>

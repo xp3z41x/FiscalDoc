@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cteSimpProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/cte">
+<CTeSimp xmlns="http://www.portalfiscal.inf.br/cte"><infCte versao="4.00" Id="CTe41261211222333000181570010000918011000918010">
+<ide><cUF>41</cUF><cCT>00091801</cCT><CFOP>6352</CFOP>
+<natOp>PRESTACAO DE SERVICO DE TRANSPORTE</natOp>
+<mod>57</mod><serie>1</serie><nCT>91801</nCT>
+<dhEmi>2026-12-15T09:18:37-03:00</dhEmi><tpImp>1</tpImp><tpEmis>1</tpEmis>
+<cDV>0</cDV><tpAmb>1</tpAmb><tpCTe>5</tpCTe><procEmi>0</procEmi>
+<verProc>4.0.7</verProc>
+<cMunEnv>4106902</cMunEnv><xMunEnv>CURITIBA</xMunEnv><UFEnv>PR</UFEnv>
+<modal>01</modal><tpServ>0</tpServ><UFIni>PR</UFIni><UFFim>SP</UFFim>
+<retira>1</retira></ide>
+<compl><xObs>TEXTO DE AMOSTRA</xObs></compl>
+<emit><CNPJ>11222333000181</CNPJ><IE>9999999990</IE>
+<xNome>INDUSTRIA E COMERCIO ZENITE SA</xNome>
+<enderEmit><xLgr>TRAVESSA DO MIRANTE</xLgr><nro>2986</nro><xBairro>CENTRO</xBairro>
+<cMun>4106902</cMun><xMun>CURITIBA</xMun><CEP>99999990</CEP><UF>PR</UF>
+<fone>9999999990</fone></enderEmit><CRT>3</CRT></emit>
+<toma><toma>4</toma><indIEToma>1</indIEToma><CNPJ>14222333000170</CNPJ><IE>9999999990</IE>
+<xNome>OPERADORA LOGISTICA AURORA LTDA</xNome><ISUF>200123456</ISUF><fone>9999999990</fone>
+<enderToma><xLgr>AVENIDA DOS IPES</xLgr><nro>100</nro><xBairro>JARDIM NOVO</xBairro>
+<cMun>3550308</cMun><xMun>SAO PAULO</xMun><CEP>99999990</CEP><UF>SP</UF><cPais>1058</cPais><xPais>BRASIL</xPais></enderToma></toma>
+<infCarga><vCarga>148320.55</vCarga><proPred>PNEUMATICOS</proPred>
+<infQ><cUnid>01</cUnid><tpMed>03</tpMed><qCarga>8420.0000</qCarga></infQ>
+<infQ><cUnid>03</cUnid><tpMed>08</tpMed><qCarga>12.0000</qCarga></infQ></infCarga>
+<det nItem="1"><cMunIni>4106902</cMunIni><xMunIni>CURITIBA</xMunIni><cMunFim>3550308</cMunFim><xMunFim>SAO PAULO</xMunFim>
+<vPrest>1500.00</vPrest><vRec>1480.00</vRec><Comp><xNome>FRETE PESO</xNome><vComp>1400.00</vComp></Comp><Comp><xNome>PEDAGIO</xNome><vComp>100.00</vComp></Comp>
+<IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>1500.00</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>1.50</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>1.50</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>13.50</vCBS></gCBS></gIBSCBS></IBSCBS>
+<infNFe><chNFe>41261212222333000144550010002951011002951011</chNFe></infNFe><infNFe><chNFe>41261212222333000144550010002951021002951027</chNFe></infNFe></det>
+<det nItem="2"><cMunIni>4106902</cMunIni><xMunIni>CURITIBA</xMunIni><cMunFim>3509502</cMunFim><xMunFim>CAMPINAS</xMunFim>
+<vPrest>700.00</vPrest><vRec>690.00</vRec>
+<IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>700.00</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.70</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.70</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>6.30</vCBS></gCBS></gIBSCBS></IBSCBS>
+<infDocAnt><chCTe>41261217222333000168570010000403101000403108</chCTe><tpPrest>2</tpPrest><infNFeTranspParcial><chNFe>41261212222333000144550010002951041002951048</chNFe></infNFeTranspParcial></infDocAnt></det>
+<infModal versaoModal="4.00"><rodo><RNTRC>12345678</RNTRC></rodo></infModal>
+<imp><ICMS><ICMS00><CST>00</CST><vBC>2200.00</vBC><pICMS>12.00</pICMS><vICMS>264.00</vICMS></ICMS00></ICMS></imp>
+<total><vTPrest>2200.00</vTPrest><vTRec>2170.00</vTRec>
+<IBSCBSTot><vBCIBSCBS>2200.00</vBCIBSCBS><gIBS><gIBSUF><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSUF>2.20</vIBSUF></gIBSUF><gIBSMun><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>2.20</vIBS></gIBS><gCBS><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vCBS>19.80</vCBS></gCBS></IBSCBSTot>
+<vTotDFe>2200.00</vTotDFe></total>
+</infCte>
+<infCTeSupl><qrCodCTe>https://dfe-portal.svrs.rs.gov.br/cte/qrCode?chCTe=41261211222333000181570010000918011000918010&amp;tpAmb=1</qrCodCTe></infCTeSupl>
+</CTeSimp>
+<protCTe versao="4.00"><infProt><tpAmb>1</tpAmb><verAplic>PR-v4_0_7</verAplic>
+<chCTe>41261211222333000181570010000918011000918010</chCTe><dhRecbto>2026-12-15T09:19:02-03:00</dhRecbto>
+<nProt>999999999999990</nProt><digVal>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</digVal><cStat>100</cStat>
+<xMotivo>TEXTO DE AMOSTRA</xMotivo></infProt></protCTe>
+</cteSimpProc>
