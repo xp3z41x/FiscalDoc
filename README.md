@@ -1,83 +1,104 @@
-<img src="assets/logo.svg" width="96" alt="">
+<div align="center">
+
+<img src="assets/logo.svg" width="112" alt="Logotipo do FiscalDoc">
 
 # FiscalDoc
 
-Visualizador e impressor de documentos fiscais eletrônicos brasileiros para Windows.
-Abre o XML, desenha o documento auxiliar e imprime. Não usa rede e não grava nada.
+**Abra o XML. Veja o documento. Imprima.**
 
-| Arquivo | Representação |
-|---|---|
-| NF-e (modelo 55) | DANFE, A4 retrato; DANFE Simplificado Tipo 2, bobina de 80 mm, quando o XML indica esse formato |
-| NFC-e (modelo 65) | DANFE NFC-e, bobina de 80 mm |
-| CT-e e CT-e Simplificado (modelo 57) | DACTE, A4 retrato |
-| MDF-e (modelo 58) | DAMDFE, A4 retrato |
-| Eventos de NF-e, NFC-e, CT-e e MDF-e | Folha A4 com os dados do evento |
+Visualizador e impressor gratuito de NF-e, NFC-e, CT-e e MDF-e para Windows.
 
-## Uso
+<br>
 
-Abra o XML pelo botão **Abrir**, arrastando-o para a janela ou pelo menu **Abrir com** do Windows.
+<img src="assets/telas/danfe.png" width="860" alt="Uma NF-e aberta no FiscalDoc">
+
+</div>
+
+<br>
+
+## Por que usar
+
+- **Simples.** Abra o arquivo e o documento aparece pronto para conferir ou imprimir.
+- **Privado.** Não usa a internet: suas notas não saem do computador.
+- **Sem cadastro.** Não pede conta, certificado digital nem configuração.
+- **Fiel ao papel.** Segue os modelos oficiais, com códigos de barras e QR Codes no tamanho exigido.
+- **Atento.** Avisa quando o documento está cancelado, denegado ou sem autorização.
+
+## O que ele abre
+
+| Arquivo XML | O que você vê |
+|:--|:--|
+| **NF-e** | DANFE em folha A4, ou o DANFE Simplificado em bobina |
+| **NFC-e** | Cupom em bobina de 80 mm, com QR Code |
+| **CT-e** | DACTE em folha A4 |
+| **MDF-e** | DAMDFE em folha A4 |
+| **Eventos** | Cancelamento, carta de correção, manifestação e outros, em folha A4 |
+
+<div align="center">
+<br>
+<img src="assets/telas/nfce.png" width="425" alt="Uma NFC-e aberta no FiscalDoc">
+<img src="assets/telas/dacte.png" width="425" alt="Um CT-e aberto no FiscalDoc">
+</div>
+
+## Como usar
+
+1. Clique em **Abrir** e escolha o XML, ou arraste o arquivo para a janela.
+2. Confira o documento na tela.
+3. Clique em **Imprimir**.
+
+No Explorador de Arquivos, você também pode clicar no XML com o botão direito e escolher **Abrir com** › **FiscalDoc**.
+
+<div align="center">
+<br>
+<img src="assets/telas/inicio.png" width="640" alt="Tela inicial do FiscalDoc">
+</div>
+
+### Atalhos do teclado
 
 | Atalho | Ação |
-|---|---|
-| Ctrl+O / Ctrl+P | Abrir / imprimir |
-| Ctrl+roda, Ctrl++ / Ctrl+- | Zoom |
-| Ctrl+0 | Tamanho real |
-| Page Up / Page Down | Página anterior / próxima |
-| Tab, Enter | Percorrer e acionar os botões |
+|:--|:--|
+| <kbd>Ctrl</kbd> + <kbd>O</kbd> | Abrir um arquivo |
+| <kbd>Ctrl</kbd> + <kbd>P</kbd> | Imprimir |
+| <kbd>Ctrl</kbd> + <kbd>+</kbd> / <kbd>Ctrl</kbd> + <kbd>-</kbd> | Aumentar ou diminuir o zoom (ou <kbd>Ctrl</kbd> + roda do mouse) |
+| <kbd>Ctrl</kbd> + <kbd>0</kbd> | Tamanho real |
+| <kbd>Page Up</kbd> / <kbd>Page Down</kbd> | Página anterior ou próxima |
 
-A impressão sai em tamanho real sempre que a área imprimível da impressora permitir.
+## Instalação
 
-## Placa de vídeo ou processador
+Funciona no Windows 10 (versão 1607 ou posterior) e no Windows 11, em computadores de 64 bits.
 
-O FiscalDoc desenha com a placa de vídeo e passa sozinho para o processador quando ela não existe ou falha.
-O resultado é o mesmo nos dois modos. A impressão usa sempre o processador.
+> [!NOTE]
+> O instalador ainda não foi publicado. Quando estiver pronto, ficará na página de [versões](../../releases).
 
-Para usar só o processador, crie uma cópia do atalho e acrescente `--cpu` ao destino dela:
+## Perguntas frequentes
 
-```powershell
-fiscaldoc.exe --cpu nota.xml
-```
+<details>
+<summary><b>O FiscalDoc consulta a nota na SEFAZ?</b></summary>
+<br>
+Não. Ele mostra o que está no XML. Se a nota foi cancelada depois que o arquivo foi salvo, o arquivo pode não ter essa informação. Para confirmar a situação atual, consulte a chave de acesso no portal da SEFAZ.
+</details>
 
-Use uma cópia porque a atualização recria o atalho original. A opção vale só para ela: um XML aberto pelo Explorador começa pela placa de vídeo.
+<details>
+<summary><b>A impressão saiu menor que o normal. Por quê?</b></summary>
+<br>
+O documento sai em tamanho real sempre que cabe na área que a impressora consegue imprimir. Com margens largas ou papel menor, ele é reduzido só o necessário. Confira o tamanho do papel na janela de impressão.
+</details>
 
-## Compilar
+<details>
+<summary><b>A janela aparece com falhas ou não abre direito.</b></summary>
+<br>
+Pode ser o driver da placa de vídeo. Crie uma cópia do atalho do FiscalDoc, abra as <b>Propriedades</b> dela e acrescente <code>--cpu</code> ao final do campo <b>Destino</b>. O resultado é o mesmo, sem usar a placa de vídeo.
+</details>
 
-Requer Windows 10 versão 1607 ou posterior e Rust com o toolchain MSVC.
+<br>
 
-```powershell
-cargo build --release
-```
+---
 
-O instalador é gerado com o [Inno Setup 6](https://jrsoftware.org/isdl.php), em `dist`:
+<div align="center">
+<sub>
 
-```powershell
-iscc installer\fiscaldoc.iss
-```
+Os documentos das imagens são fictícios. Distribuído sob a licença [MIT](LICENSE).<br>
+Para compilar: Rust (MSVC) e `cargo build --release`. Detalhes técnicos em [CLAUDE.md](CLAUDE.md).
 
-## Desenvolver
-
-```powershell
-cargo test
-```
-
-Para conferir o desenho sem abrir a janela, gere uma imagem PNG de cada página:
-
-```powershell
-cargo run --example snapshot -- target\paginas tests\samples\nfe-homologacao.xml
-```
-
-| Módulo | Papel |
-|---|---|
-| `xml`, `format`, `access_key` | leitura do arquivo e formatação dos valores |
-| `text`, `canvas`, `flow` | medição de texto, desenho em milímetros e paginação |
-| `documents` | um layout por tipo de documento |
-| `render` | desenho das páginas com Direct2D, na tela e no papel |
-| `graphics` | efeito de vidro e qualidade do texto, sem depender das preferências visuais do Windows |
-| `chrome`, `scroll`, `window` | botões, rolagem e janela |
-| `print` | impressão |
-
-Os arquivos em `tests/samples` contêm apenas dados fictícios.
-
-## Licença
-
-[MIT](LICENSE)
+</sub>
+</div>
